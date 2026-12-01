@@ -35,8 +35,9 @@ jobs:
           context: ./
           push: true
           dockerfile: ./Dockerfile   # Specify the path to your Dockerfile here
-          tags: moisesgc/webacademy:latest
+          tags: gaabrhiel/webacademy-lab04:latest
   deploy:
+    if: ${{ false }}
     needs: lint
     name: Setup Gcloud Account
     runs-on: ubuntu-latest
